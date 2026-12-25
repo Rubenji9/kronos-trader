@@ -1,10 +1,14 @@
 {
- "cash": 92226.17866420749,
+ "cash": 87040.9779959946,
  "starting_cash": 100000,
  "positions": {
   "MSFT": {
    "qty": 14.0,
    "avg_price": 458.9893897705078
+  },
+  "SPY": {
+   "qty": 7.0,
+   "avg_price": 740.6000954589844
   }
  },
  "trades": [
@@ -249,6 +253,17 @@
    "fee": 1.0,
    "reason": "comit\u00e9 \u2192 7%",
    "pnl": null
+  },
+  {
+   "ts": "2026-12-25T02:43:30+00:00",
+   "run": "2026-12-24-66358",
+   "ticker": "SPY",
+   "side": "BUY",
+   "qty": 7,
+   "price": 740.6001,
+   "fee": 1.0,
+   "reason": "comit\u00e9 \u2192 5%",
+   "pnl": null
   }
  ],
  "equity_history": [
@@ -467,6 +482,12 @@
    "equity": 98669.12,
    "cash": 92226.18,
    "bench": 734.44
+  },
+  {
+   "date": "2026-12-24",
+   "equity": 98755.41,
+   "cash": 87040.98,
+   "bench": 740.23
   }
  ]
 }
